@@ -17,6 +17,7 @@ import {
 } from '@/components/Icons';
 import { featureProducts, productModalData } from '@/lib/products';
 import { SITE } from '@/lib/site';
+import { newsItems } from '@/lib/news';
 import HeroShowcase from '@/components/HeroShowcase';
 import './hero.css';
 import './home.css';
@@ -247,6 +248,62 @@ export default function HomePage() {
                 </div>
                 <figcaption>ติดตั้งคู่บนชั้นสเตนเลสของร้านในศูนย์การค้า</figcaption>
               </figure>
+            </div>
+          </div>
+        </section>
+        {/* ---------------- News ---------------- */}
+        <section id="news" className="section section-tint" aria-labelledby="news-title">
+          <div className="container">
+            <div className="section-head news-heading">
+              <div>
+                <p className="eyebrow">LATEST NEWS</p>
+
+                <h2 id="news-title">
+                  ข่าวสารและ
+                  <br />
+                  <span>เรื่องราวจาก GEF</span>
+                </h2>
+              </div>
+
+              <p>
+                ติดตามข่าวสาร กิจกรรม และความรู้เกี่ยวกับเครื่องปั่นเชิงพาณิชย์
+                สำหรับธุรกิจเครื่องดื่ม
+              </p>
+            </div>
+
+            <div className="news-grid">
+              {newsItems.map((item) => (
+                <article key={item.slug} className="news-card">
+                  {/* รูปภาพข่าว */}
+                  <Link href={`/news/${item.slug}`} target="_blank" rel="noopener noreferrer" className="news-image" aria-label={`อ่านข่าว ${item.title}`}>
+                    <Image
+                      src={item.image}
+                      alt={item.title}
+                      fill
+                      sizes="(max-width: 700px) 100vw, (max-width: 1000px) 50vw, 360px"
+                    />
+                  </Link>
+
+                  <div className="news-body">
+                    <div className="news-meta">
+                      <span>{item.category}</span>
+                      <time>{item.date}</time>
+                    </div>
+
+                    {/* หัวข้อข่าว */}
+                    <Link href={`/news/${item.slug}`} target="_blank" rel="noopener noreferrer" className="news-title-link">
+                      <h3>{item.title}</h3>
+                    </Link>
+                    <p>{item.excerpt}</p>
+
+                    {/* ปุ่มอ่านเพิ่มเติม */}
+                    <Link href={`/news/${item.slug}`} target="_blank" rel="noopener noreferrer" className="news-link">
+                      อ่านเพิ่มเติม
+                      <span aria-hidden="true">→</span>
+                    </Link>
+                  </div>
+                </article>
+              ))}
             </div>
           </div>
         </section>

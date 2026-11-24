@@ -79,6 +79,10 @@ export default function Navbar({ isContactPage = false }: NavbarProps) {
               </div>
             )}
           </div>
+          
+          <Link href="/#news" className="nav-link">
+            ข่าวสาร
+          </Link>
 
           <Link href="/#branches" className="nav-link">
             สาขา
