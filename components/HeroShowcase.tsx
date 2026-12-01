@@ -30,7 +30,7 @@ const SLIDES: Slide[] = [
     readout: [
       { value: '< 40', unit: 'dB', label: 'ระดับเสียงขณะปั่น' },
       { value: '18,000', unit: 'RPM', label: 'ความเร็วรอบ' },
-      { value: '1.5', unit: 'ลิตร', label: 'ความจุโถ' },
+      { value: '1.2', unit: 'ลิตร', label: 'ความจุโถ' },
       { value: '9', unit: 'มม.', label: 'ความหนาฝาครอบเก็บเสียง' },
     ],
   },

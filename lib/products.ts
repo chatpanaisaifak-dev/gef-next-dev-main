@@ -60,7 +60,7 @@ export const productModalData: Record<ProductKey, ModalProductData> = {
     ],
     specs: [
       { label: "กำลัง", value: "1,500 - 2,000 W, 220 - 240V" },
-      { label: "ความจุ", value: "1.5 ลิตร" },
+      { label: "ความจุ", value: "1.2 ลิตร" },
       { label: "ความเร็ว", value: "18,000 RPM" },
       { label: "น้ำหนัก", value: "11.1 กก." }
     ],
