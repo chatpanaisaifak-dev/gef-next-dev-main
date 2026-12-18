@@ -80,7 +80,7 @@ export default function Navbar({ isContactPage = false }: NavbarProps) {
             )}
           </div>
           
-          <Link href="/#news" className="nav-link">
+          <Link href="/news" className="nav-link">
             ข่าวสาร
           </Link>
 
@@ -127,6 +127,9 @@ export default function Navbar({ isContactPage = false }: NavbarProps) {
           </Link>
           <Link href="/#compare" onClick={closeAll}>
             เทียบสเปกทุกรุ่น
+          </Link>
+          <Link href="/news" onClick={closeAll}>
+            ข่าวสาร
           </Link>
           <Link href="/#branches" onClick={closeAll}>
             สาขา
